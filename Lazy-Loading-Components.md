@@ -11,7 +11,7 @@ export default () => {
                 !!!window.__SSR__ &&
                 <Suspense fallback={<div>Loading...</div>}>
                     <div>
-                        {createElement(React.lazy(() => import("../yo.js")))}
+                        {createElement(React.lazy(() => import("../lazy.js")))}
                     </div>
                 </Suspense>
             }
