@@ -2,6 +2,8 @@ To **Lazy Load** a component you need to **check** if you are rendering on the *
 
 *index.js*
 ```jsx
+import React, {Suspense, createElement} from "react"
+
 export default () => {
     return (
         <div>
@@ -9,17 +11,18 @@ export default () => {
                 !!!window.__SSR__ &&
                 <Suspense fallback={<div>Loading...</div>}>
                     <div>
-                        {React.createElement(React.lazy(() => import("../lazy.js")))}
+                        {createElement(React.lazy(() => import("../yo.js")))}
                     </div>
                 </Suspense>
             }
+            <h1>I am not lazy</h1>
         </div>
     );
 }
 ```
 
 *lazy.js*
-```
+```jsx
 export default () => {
     return (
         <div>
