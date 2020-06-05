@@ -23,7 +23,7 @@ export default () => {
 export default () => {
     return (
         <div>
-            Hello From ASYN
+            I am a very lazy component
         </div>
     );
 }
