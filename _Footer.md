@@ -1,0 +1,1 @@
+Star us on [github](https://github.com/eAdded/FireJS) or checkout our [npmjs page](https://www.npmjs.com/package/@eadded/firejs).
