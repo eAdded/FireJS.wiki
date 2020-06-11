@@ -8,4 +8,4 @@ FireJS handles page preloading, builds optimised chunks, grows with you using po
 
 Excited to learn more?
 
-Visit the quick start guide to get your site spinning within a minute.
+Visit the [quick start](Quick-Start) guide to get your site spinning within a minute.
