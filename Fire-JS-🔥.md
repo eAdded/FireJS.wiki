@@ -1,5 +1,3 @@
-# Fire JS 🔥
-
 **A zero-config, highly customizable, progressive react static site generator with blazingly fast SSR and on the fly builds.**
 
 Build professional quality static websites with no limitations whatsoever. FireJS sites are fully functional React apps, so you can create high-quality, dynamic web apps, from blogs to e-commerce sites to user dashboards.
