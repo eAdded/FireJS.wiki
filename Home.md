@@ -9,3 +9,19 @@ FireJS handles page preloading, builds optimised chunks, grows with you using po
 Excited to learn more?
 
 Visit the [quick start](Quick-Start) guide to get your site spinning within a minute.
+
+# Features
+
++ **Fast WebPages** FireJS preloads external chunks such as react, react-dom and provides a Link Component which helps preload in-project pages beforehand for faster and snappier websites.
+
++ **Node interface for on the fly rendering (SSR)** FireJS provides an `export-fly` mechanism which extracts the min chunks required for SSR and bundles it into a single unit, which when combined with the CustomRenderer helps render FireJS pages on the fly. You can render them on a serverless function or on a full-fledged Server.
+
++ **Dev friendly CLI interface** FireJS provides a fast and dev friendly CLI interface.
+
++ **Plugins** FireJS provides a rich plugin API which helps users to develop or install required features as per their need. Customize webpack or your routes. Use plugins to load Data From Anywhere. FireJS pulls in data from any data source, whether it’s Markdown files, a headless CMS like Contentful or WordPress, or a REST or GraphQL API. Use plugins to load and pass on data to your pages as props.
+
++ **Routes** FireJS allows any page to have multiple routes without rewriting the same code a thousand times. FireJS routes are similar to file-system dirs, so you never get a page conflict when pushing the site to a static host.
+
++ **Highly customizable project structure and webpack** FireJS don't bind you to a fixed thought. If you don't like something, then just change it.
+
++ Supports JSX, `LESS, SASS, CSS` modules out of the box. Want more? Just install it using a simple `npm install` or `yarn add`
