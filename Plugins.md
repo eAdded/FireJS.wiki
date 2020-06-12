@@ -23,7 +23,7 @@ Using PagePlugin one can do per page actions, like providing paths and content f
 
 ```typescript
 constructor() {
-   super("index.js");
+   super(name_of_the_page);
 }
 ```
 
@@ -78,14 +78,18 @@ Here we are building a plugin which renders the path `/aniket/firejs` for the pa
 Using GlobalPlugin one can perform actions in the global scope, like tweaking the express server or editing the webpack config for all the pages.
 
 ***
+
 The `server` arg is nothing but an instance of the express server.
-```
+
+```typescript
 initServer(server: Express.Application) {}
 ```
 
 ***
-T
-```
+
+The `webpackConfig` object can be used to tweak the webpack configuration for each and every page.
+
+```typescript
 initWebpack(webpackConfig: WebpackConfig) {}
 ```
 
