@@ -1,21 +1,28 @@
-**🏡 [Home](Home)**
+🏡 **[Home](Home)**
+<details>
+<summary>
+<b>Getting Started</b> 
+</summary>
 
-**🏁 [QuickStart](Quick-Start)**
++ 🏁 **[QuickStart](Quick-Start)**
 
-**🛣 [Pages and Paths](Pages-and-Paths)**
++ 🛣 **[Pages and Paths](Pages-and-Paths)**
 
-**📂 [Dir Structure](Dir-Structure)**
++ 📂 **[Dir Structure](Dir-Structure)**
+
++ ⚛️ **[Components](Components)**
+
+</summary>
+</details>
 
 <details>
 <summary>
 <b>Tips and Tricks</b> 
 </summary>
-<br>
-<b>
+<br/>
 
-+ 🦥 [Lazy Loading](Lazy-Loading)
++ 🦥 **[Lazy Loading](Lazy-Loading)**
  
-</b>
 </summary>
 </details>
 
