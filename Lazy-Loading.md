@@ -37,6 +37,6 @@ export default () => {
 ```
 | 
 | _ pages
-|   | index.js
-|lazy.js
+|   |   index.js
+| lazy.js
 ```
