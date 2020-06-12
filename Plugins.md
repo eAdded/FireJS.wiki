@@ -19,7 +19,7 @@ There are 2 types of plugins in FireJS
 <p>
 Using PagePlugin one can do per page actions, like providing paths and content for dynamic pages or editing the webpack config for the page.
 
-**Constructor** requires to call the `super` function with the name of the respective page.
+**Constructor** requires you to call the `super` function with the name of the respective page.
 
 ```typescript
 constructor() {
@@ -37,7 +37,7 @@ async onBuild(renderPage: (path: string, content: any) => void, ...extra: any): 
 
 ***
 
-**initWebpack** function is triggered before instantiating the webpack compiler. The `webpackConfig` object is used to tweak WebpackConfig.
+**initWebpack** function is triggered before instantiating the webpack compiler. The `webpackConfig` object is used to tweak the Webpack Configuration for the respected page.
 
 ```typescript
 initWebpack(webpackConfig: WebpackConfig) {}
@@ -52,18 +52,20 @@ import PagePlugin from "@eadded/firejs/dist/classes/Plugins/PagePlugin";
 
 export default class hello extends PagePlugin {
     constructor() {
-        super("index.jsx");
+        super("[author]/[article].js");
     }
 
     async onBuild(renderPage) {
-        renderPage("/index", {name:"This is a content"})
+        renderPage("/aniket/firejs", {name:"This is a content"})
     }
     
     initWebpack(webpackConfig) {
-       webpack.output.filename = "hello[contentHash].js",
+       webpack.output.filename = "hello[contentHash].js"
     }
 }
 ```
+
+Here we are building a plugin which renders the path `/aniket/firejs` for the page `[author]/[article].js` with content `{name:"This is a content"}`. The page `[author]/[article].js` can access this content using `props.content`.
 
 </p>
 </details>
@@ -72,6 +74,20 @@ export default class hello extends PagePlugin {
 <summary><b>GlobalPlugin</b></summary>
 <br/>
 <p>
+
+Using GlobalPlugin one can perform actions in the global scope, like tweaking the express server or editing the webpack config for all the pages.
+
+***
+The `server` arg is nothing but an instance of the express server.
+```
+initServer(server: Express.Application) {}
+```
+
+***
+T
+```
+initWebpack(webpackConfig: WebpackConfig) {}
+```
 
 </p>
 </details>
