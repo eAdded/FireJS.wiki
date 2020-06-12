@@ -15,6 +15,16 @@
 </summary>
 </details>
 
+<summary>
+<b>Advance</b> 
+</summary>
+<br/>
+
++ 💻 **[Coomand Line Interface](Command-Line-Dashboard)**
+ 
+</summary>
+</details>
+
 <details>
 <summary>
 <b>Tips and Tricks</b> 
@@ -25,4 +35,3 @@
  
 </summary>
 </details>
-
