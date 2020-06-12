@@ -1,5 +1,5 @@
-**[Home](Home)**
+**[Home 🏡](Home)**
 
-**[QuickStart](Quick-Start)**
+**[QuickStart 🏁](Quick-Start)**
 
-**[Pages and Paths](Pages-and-Paths)**
+**[Pages and Paths 🛣](Pages-and-Paths)**,
