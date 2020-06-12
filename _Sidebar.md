@@ -17,7 +17,6 @@
 
 <details>
 <summary><b>Advance</b></summary>
-<br/>
 
 + 🔌 **[Plugins](Plugins)**
 
