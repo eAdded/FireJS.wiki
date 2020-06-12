@@ -72,7 +72,6 @@ Here we are building a plugin which renders the path `/aniket/firejs` for the pa
 
 <details>
 <summary><b>GlobalPlugin</b></summary>
-<br/>
 <p>
 
 Using GlobalPlugin one can perform actions in the global scope, like tweaking the express server or editing the webpack config for all the pages.
@@ -91,6 +90,28 @@ The `webpackConfig` object can be used to tweak the webpack configuration for ea
 
 ```typescript
 initWebpack(webpackConfig: WebpackConfig) {}
+```
+
+***
+
+**Example**
+
+```typescript
+import GlobalPlugin from "@eadded/firejs/dist/classes/Plugins/GlobalPlugin";
+
+export default class extends GlobalPlugin {
+    constructor() {
+        super();
+    }
+
+    initServer(server) {
+        server.post("/hello",()=>console.log("The client said hello using POST"));
+    }
+    
+    initWebpack(webpackConfig) {
+       webpack.output.filename = "hello[contentHash].js"
+    }
+}
 ```
 
 </p>
