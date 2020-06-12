@@ -1,8 +1,8 @@
+
 🏡 **[Home](Home)**
+
 <details>
-<summary>
-<b>Getting Started</b> 
-</summary>
+<summary><b>Getting Started</b> </summary>
 
 + 🏁 **[QuickStart](Quick-Start)**
 
@@ -15,20 +15,17 @@
 </summary>
 </details>
 
-<summary>
-<b>Advance</b> 
-</summary>
+<details>
+<summary><b>Advance</b></summary>
 <br/>
 
-+ 💻 **[Coomand Line Interface](Command-Line-Dashboard)**
++ 💻 **[Command Line Interface](Command-Line-Interface)**
  
 </summary>
 </details>
 
 <details>
-<summary>
-<b>Tips and Tricks</b> 
-</summary>
+<summary><b>Tips and Tricks</b> </summary>
 <br/>
 
 + 🦥 **[Lazy Loading](Lazy-Loading)**
