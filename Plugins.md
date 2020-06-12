@@ -11,8 +11,6 @@ plugins:
 ```
 ## Types
 
-There are 2 types of plugins in FireJS
-
 <details>
 <summary><b>PagePlugin</b></summary>
 <br/>
@@ -117,11 +115,13 @@ export default class extends GlobalPlugin {
 </p>
 </details>
 
+***
+
 One can write plugins by exporting a class which extends the required Plugin Interface, much like writing react class components by extending `React.Component`.
 
 exporting as default is not mandatory. You can export multiple plugins from the same file by using different names.
 
-**Local Plugins and Plugins as dependencies**
+## Local Plugins and Plugins as dependencies
 
 You can create plugins within the project or outside it, or just download it as a node_module. Internally FireJS uses the `require()` function from nodejs to load your plugins.
 
