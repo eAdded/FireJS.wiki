@@ -20,6 +20,7 @@
 <br/>
 
 + 🔌 **[Plugins](Plugins)**
+
 + 💻 **[Command Line Interface](Command-Line-Interface)**
 
 </summary>
