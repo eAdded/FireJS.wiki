@@ -8,16 +8,14 @@
 
 <details>
 <summary>
-
-**Tips and Tricks** 
-
+<b>Tips and Tricks</b> 
 </summary>
 <br>
-<p>
+<b>
 
-**🦥 [Lazy Loading](Lazy-Loading)**
-
-</p>
++ 🦥 [Lazy Loading](Lazy-Loading)
+ 
+</b>
 </summary>
 </details>
 
