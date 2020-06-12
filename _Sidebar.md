@@ -7,10 +7,16 @@
 **📂 [Dir Structure](Dir-Structure)**
 
 <details>
-<summary><p> **Tips and Tricks** </p></summary>
+<summary>
+
+**Tips and Tricks** 
+
+</summary>
 <br>
 <p>
+
 **🦥 [Lazy Loading](Lazy-Loading)**
+
 </p>
 </summary>
 </details>
