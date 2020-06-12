@@ -29,7 +29,7 @@ constructor() {
 
 ***
 
-**onBuild** function is triggered before rendering and after webpack compiler finishes the build. The `renderPage` callback is used to provide path and content for the page.
+**onBuild** function is triggered before rendering and after webpack compiler finishes the build. The `renderPage` callback is used to provide [path](Pages-and-Paths) and content for the page.
 
 ```typescript
 async onBuild(renderPage: (path: string, content: any) => void, ...extra: any): Promise<void> {}
@@ -37,11 +37,34 @@ async onBuild(renderPage: (path: string, content: any) => void, ...extra: any): 
 
 ***
 
-**initWebpack** function is triggered before instantiating the webpack compiler. The `webpackConfig` object is used to tweak webpackConfig.
+**initWebpack** function is triggered before instantiating the webpack compiler. The `webpackConfig` object is used to tweak WebpackConfig.
 
 ```typescript
 initWebpack(webpackConfig: WebpackConfig) {}
 ```
+
+***
+
+**Example**
+
+```typescript
+import PagePlugin from "@eadded/firejs/dist/classes/Plugins/PagePlugin";
+
+export default class hello extends PagePlugin {
+    constructor() {
+        super("index.jsx");
+    }
+
+    async onBuild(renderPage) {
+        renderPage("/index", {name:"This is a content"})
+    }
+    
+    initWebpack(webpackConfig) {
+       webpack.output.filename = "hello[contentHash].js",
+    }
+}
+```
+
 </p>
 </details>
 
