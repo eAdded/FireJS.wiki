@@ -32,3 +32,5 @@
  
 </summary>
 </details>
+
+**🗒️ All examples in this documentation are written in typescript**
