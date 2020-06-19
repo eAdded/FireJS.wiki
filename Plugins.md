@@ -46,7 +46,7 @@ initWebpack(webpackConfig: WebpackConfig) {}
 **Example**
 
 ```typescript
-import PagePlugin from "@eadded/firejs/dist/classes/Plugins/PagePlugin";
+import PagePlugin from "@eadded/firejs/plugins/PagePlugin";
 
 export default class hello extends PagePlugin {
     constructor() {
@@ -95,7 +95,7 @@ initWebpack(webpackConfig: WebpackConfig) {}
 **Example**
 
 ```typescript
-import GlobalPlugin from "@eadded/firejs/dist/classes/Plugins/GlobalPlugin";
+import GlobalPlugin from "@eadded/firejs/plugins/GlobalPlugin";
 
 export default class extends GlobalPlugin {
     constructor() {
