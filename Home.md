@@ -23,5 +23,3 @@ Visit the [quick start](Quick-Start) guide to get your site spinning within a mi
 + **Routes** FireJS allows any page to have multiple routes without rewriting the same code a thousand times. FireJS routes are similar to file-system dirs, so you never get a page conflict when pushing the site to a static host.
 
 + **Highly customizable project structure and webpack** FireJS don't bind you to a fixed thought. If you don't like something, then just change it.
-
-+ Supports JSX, `LESS, SASS, CSS` modules out of the box. Want more? Just install it using a simple `npm install` or `yarn add`
